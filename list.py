@@ -1,3 +1,9 @@
 list = [1,2,3,4]
 
-print(sum(list))
+def list_sum(list):
+    sum = 0
+    for i in list:
+        sum += i
+    return sum
+
+print(list_sum(list))
