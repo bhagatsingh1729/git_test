@@ -6,4 +6,4 @@ def list_sum(list):
         sum += i
     return sum
 
-print(list_sum(list))
+print(f"The sum of the list is: {list_sum(list)}")
